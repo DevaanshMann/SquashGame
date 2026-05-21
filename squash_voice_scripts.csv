@@ -1,0 +1,551 @@
+ID,DrillType,Position,Shot,Tempo,Difficulty,Text
+VS_0001,Simulation,ML,Volley->Drive,Natural,Advanced,Mid Left — Volley! Mid Left — Drive!
+VS_0002,Shot,FL,Drop,Slow,Intermediate,"Front Left — Drop, recover to T"
+VS_0003,Shot,BMCR,Drive,Natural,Intermediate,"Back Mid Court Right — Drive, recover to T"
+VS_0004,Simulation,FL,Drop->Volley,Explosive,Elite,Front Left — Drop! Front Mid Court Right — Volley!
+VS_0005,Custom,MR,Volley,Natural,Elite,Custom — Mid Right — Volley
+VS_0006,Custom,FMCL,Volley,Explosive,Elite,Custom — Front Mid Court Left — Volley
+VS_0007,Shot,FMCL,Kill,Slow,Advanced,"Front Mid Court Left — Kill, recover to T"
+VS_0008,Shot,FMCL,Drop,Slow,Beginner,"Front Mid Court Left — Drop, recover to T"
+VS_0009,Shot,ML,Volley,Natural,Intermediate,"Mid Left — Volley, recover to T"
+VS_0010,Custom,BL,Drive,Natural,Advanced,Custom — Back Left — Drive
+VS_0011,Shot,BL,Drive,Natural,Elite,"Back Left — Drive, recover to T"
+VS_0012,Custom,FMCR,Kill,Natural,Advanced,Custom — Front Mid Court Right — Kill
+VS_0013,Simulation,MR,Drive->Lob,Natural,Elite,Mid Right — Drive! Back Right — Lob!
+VS_0014,Simulation,FR,Boast->Drop,Natural,Beginner,Front Right — Boast! Front Mid Court Right — Drop!
+VS_0015,Custom,BL,Lob,Explosive,Intermediate,Custom — Back Left — Lob
+VS_0016,Movement,FMCR,,Slow,Intermediate,"Front Mid Court Right — Move, recover to T"
+VS_0017,Custom,BMCR,Lob,Explosive,Advanced,Custom — Back Mid Court Right — Lob
+VS_0018,Simulation,BMCL,Lob->Volley,Explosive,Intermediate,Back Mid Court Left — Lob! Mid Left — Volley!
+VS_0019,Custom,ML,Drive,Natural,Elite,Custom — Mid Left — Drive
+VS_0020,Custom,FMCR,Drop,Slow,Intermediate,Custom — Front Mid Court Right — Drop
+VS_0021,Movement,FMCL,,Explosive,Intermediate,"Front Mid Court Left — Move, recover to T"
+VS_0022,Simulation,BMCL,Lob->Drive,Explosive,Intermediate,Back Mid Court Left — Lob! Back Right — Drive!
+VS_0023,Movement,BMCR,,Slow,Elite,"Back Mid Court Right — Move, recover to T"
+VS_0024,Movement,MR,,Slow,Elite,"Mid Right — Move, recover to T"
+VS_0025,Custom,FMCR,Volley,Slow,Advanced,Custom — Front Mid Court Right — Volley
+VS_0026,Movement,FR,,Explosive,Intermediate,"Front Right — Move, recover to T"
+VS_0027,Simulation,FMCR,Drop->Drive,Natural,Intermediate,Front Mid Court Right — Drop! Mid Right — Drive!
+VS_0028,Simulation,FR,Kill->Lob,Natural,Advanced,Front Right — Kill! Back Right — Lob!
+VS_0029,Movement,BL,,Explosive,Advanced,"Back Left — Move, recover to T"
+VS_0030,Movement,FL,,Natural,Advanced,"Front Left — Move, recover to T"
+VS_0031,Shot,BMCL,Drive,Slow,Elite,"Back Mid Court Left — Drive, recover to T"
+VS_0032,Custom,BMCR,Lob,Slow,Elite,Custom — Back Mid Court Right — Lob
+VS_0033,Shot,FMCL,Drop,Natural,Intermediate,"Front Mid Court Left — Drop, recover to T"
+VS_0034,Simulation,BL,Drive->Volley,Slow,Advanced,Back Left — Drive! Mid Right — Volley!
+VS_0035,Movement,FR,,Explosive,Beginner,"Front Right — Move, recover to T"
+VS_0036,Shot,BMCL,Lob,Slow,Beginner,"Back Mid Court Left — Lob, recover to T"
+VS_0037,Movement,ML,,Natural,Intermediate,"Mid Left — Move, recover to T"
+VS_0038,Shot,FMCR,Drop,Explosive,Beginner,"Front Mid Court Right — Drop, recover to T"
+VS_0039,Custom,FMCL,Volley,Slow,Elite,Custom — Front Mid Court Left — Volley
+VS_0040,Movement,MR,,Natural,Beginner,"Mid Right — Move, recover to T"
+VS_0041,Custom,BL,Lob,Slow,Elite,Custom — Back Left — Lob
+VS_0042,Custom,FMCR,Drop,Slow,Intermediate,Custom — Front Mid Court Right — Drop
+VS_0043,Custom,FMCR,Kill,Slow,Beginner,Custom — Front Mid Court Right — Kill
+VS_0044,Shot,MR,Drive,Natural,Elite,"Mid Right — Drive, recover to T"
+VS_0045,Shot,FMCR,Kill,Slow,Intermediate,"Front Mid Court Right — Kill, recover to T"
+VS_0046,Custom,BMCL,Lob,Natural,Beginner,Custom — Back Mid Court Left — Lob
+VS_0047,Shot,FMCL,Kill,Natural,Intermediate,"Front Mid Court Left — Kill, recover to T"
+VS_0048,Simulation,MR,Drive->Volley,Slow,Intermediate,Mid Right — Drive! Mid Right — Volley!
+VS_0049,Shot,ML,Volley,Explosive,Beginner,"Mid Left — Volley, recover to T"
+VS_0050,Movement,FMCL,,Slow,Beginner,"Front Mid Court Left — Move, recover to T"
+VS_0051,Simulation,FR,Drop->Volley,Explosive,Elite,Front Right — Drop! Front Mid Court Right — Volley!
+VS_0052,Custom,FMCL,Kill,Explosive,Advanced,Custom — Front Mid Court Left — Kill
+VS_0053,Simulation,BL,Lob->Volley,Explosive,Beginner,Back Left — Lob! Mid Left — Volley!
+VS_0054,Movement,BL,,Natural,Elite,"Back Left — Move, recover to T"
+VS_0055,Shot,BL,Lob,Slow,Advanced,"Back Left — Lob, recover to T"
+VS_0056,Movement,BMCR,,Explosive,Beginner,"Back Mid Court Right — Move, recover to T"
+VS_0057,Shot,FL,Boast,Explosive,Advanced,"Front Left — Boast, recover to T"
+VS_0058,Simulation,FMCR,Volley->Boast,Explosive,Elite,Front Mid Court Right — Volley! Front Right — Boast!
+VS_0059,Custom,BMCL,Lob,Slow,Beginner,Custom — Back Mid Court Left — Lob
+VS_0060,Custom,FMCL,Volley,Slow,Advanced,Custom — Front Mid Court Left — Volley
+VS_0061,Movement,BR,,Slow,Elite,"Back Right — Move, recover to T"
+VS_0062,Custom,BR,Boast,Natural,Elite,Custom — Back Right — Boast
+VS_0063,Custom,FL,Drop,Natural,Elite,Custom — Front Left — Drop
+VS_0064,Simulation,FMCL,Kill->Volley,Explosive,Intermediate,Front Mid Court Left — Kill! Mid Left — Volley!
+VS_0065,Simulation,BMCR,Lob->Lob,Explosive,Elite,Back Mid Court Right — Lob! Back Mid Court Left — Lob!
+VS_0066,Custom,FR,Kill,Natural,Beginner,Custom — Front Right — Kill
+VS_0067,Custom,FR,Kill,Natural,Intermediate,Custom — Front Right — Kill
+VS_0068,Custom,MR,Volley,Natural,Intermediate,Custom — Mid Right — Volley
+VS_0069,Custom,FMCL,Drop,Natural,Advanced,Custom — Front Mid Court Left — Drop
+VS_0070,Movement,FL,,Slow,Beginner,"Front Left — Move, recover to T"
+VS_0071,Simulation,ML,Volley->Boast,Natural,Advanced,Mid Left — Volley! Back Left — Boast!
+VS_0072,Custom,BMCR,Lob,Slow,Beginner,Custom — Back Mid Court Right — Lob
+VS_0073,Shot,BMCR,Lob,Slow,Beginner,"Back Mid Court Right — Lob, recover to T"
+VS_0074,Custom,BMCL,Lob,Natural,Advanced,Custom — Back Mid Court Left — Lob
+VS_0075,Shot,BL,Lob,Explosive,Elite,"Back Left — Lob, recover to T"
+VS_0076,Movement,MR,,Slow,Intermediate,"Mid Right — Move, recover to T"
+VS_0077,Custom,BMCL,Drive,Natural,Beginner,Custom — Back Mid Court Left — Drive
+VS_0078,Simulation,FMCL,Volley->Lob,Slow,Beginner,Front Mid Court Left — Volley! Back Right — Lob!
+VS_0079,Movement,FMCR,,Explosive,Elite,"Front Mid Court Right — Move, recover to T"
+VS_0080,Movement,BR,,Explosive,Beginner,"Back Right — Move, recover to T"
+VS_0081,Movement,BL,,Natural,Intermediate,"Back Left — Move, recover to T"
+VS_0082,Shot,FR,Boast,Slow,Beginner,"Front Right — Boast, recover to T"
+VS_0083,Custom,FMCL,Drop,Explosive,Elite,Custom — Front Mid Court Left — Drop
+VS_0084,Simulation,FMCR,Drop->Drive,Natural,Intermediate,Front Mid Court Right — Drop! Mid Right — Drive!
+VS_0085,Movement,FMCR,,Slow,Beginner,"Front Mid Court Right — Move, recover to T"
+VS_0086,Shot,FMCL,Drop,Natural,Intermediate,"Front Mid Court Left — Drop, recover to T"
+VS_0087,Simulation,BR,Lob->Kill,Natural,Beginner,Back Right — Lob! Front Mid Court Left — Kill!
+VS_0088,Movement,BMCR,,Slow,Advanced,"Back Mid Court Right — Move, recover to T"
+VS_0089,Shot,FR,Kill,Slow,Intermediate,"Front Right — Kill, recover to T"
+VS_0090,Shot,BMCL,Lob,Slow,Beginner,"Back Mid Court Left — Lob, recover to T"
+VS_0091,Shot,FMCL,Drop,Explosive,Beginner,"Front Mid Court Left — Drop, recover to T"
+VS_0092,Movement,BMCR,,Natural,Advanced,"Back Mid Court Right — Move, recover to T"
+VS_0093,Shot,BMCR,Lob,Natural,Advanced,"Back Mid Court Right — Lob, recover to T"
+VS_0094,Simulation,BR,Boast->Drop,Explosive,Beginner,Back Right — Boast! Front Left — Drop!
+VS_0095,Simulation,FR,Kill->Volley,Natural,Beginner,Front Right — Kill! Mid Right — Volley!
+VS_0096,Movement,BL,,Slow,Advanced,"Back Left — Move, recover to T"
+VS_0097,Simulation,BMCR,Lob->Volley,Natural,Beginner,Back Mid Court Right — Lob! Mid Left — Volley!
+VS_0098,Shot,MR,Volley,Slow,Intermediate,"Mid Right — Volley, recover to T"
+VS_0099,Custom,MR,Volley,Natural,Elite,Custom — Mid Right — Volley
+VS_0100,Movement,BR,,Natural,Elite,"Back Right — Move, recover to T"
+VS_0101,Movement,FMCR,,Natural,Intermediate,"Front Mid Court Right — Move, recover to T"
+VS_0102,Shot,BMCL,Lob,Explosive,Beginner,"Back Mid Court Left — Lob, recover to T"
+VS_0103,Shot,FL,Drop,Natural,Elite,"Front Left — Drop, recover to T"
+VS_0104,Movement,MR,,Slow,Beginner,"Mid Right — Move, recover to T"
+VS_0105,Shot,FL,Boast,Explosive,Advanced,"Front Left — Boast, recover to T"
+VS_0106,Custom,ML,Drive,Natural,Elite,Custom — Mid Left — Drive
+VS_0107,Simulation,FR,Drop->Drive,Natural,Intermediate,Front Right — Drop! Back Right — Drive!
+VS_0108,Shot,BMCL,Lob,Natural,Advanced,"Back Mid Court Left — Lob, recover to T"
+VS_0109,Simulation,BMCL,Lob->Drive,Slow,Beginner,Back Mid Court Left — Lob! Back Right — Drive!
+VS_0110,Custom,ML,Volley,Natural,Intermediate,Custom — Mid Left — Volley
+VS_0111,Custom,BMCR,Lob,Explosive,Advanced,Custom — Back Mid Court Right — Lob
+VS_0112,Shot,MR,Drive,Natural,Elite,"Mid Right — Drive, recover to T"
+VS_0113,Shot,FL,Boast,Natural,Beginner,"Front Left — Boast, recover to T"
+VS_0114,Custom,BL,Lob,Natural,Beginner,Custom — Back Left — Lob
+VS_0115,Shot,BMCL,Lob,Explosive,Elite,"Back Mid Court Left — Lob, recover to T"
+VS_0116,Movement,BMCL,,Explosive,Advanced,"Back Mid Court Left — Move, recover to T"
+VS_0117,Custom,BMCR,Drive,Slow,Beginner,Custom — Back Mid Court Right — Drive
+VS_0118,Movement,BL,,Natural,Beginner,"Back Left — Move, recover to T"
+VS_0119,Custom,BMCL,Drive,Natural,Advanced,Custom — Back Mid Court Left — Drive
+VS_0120,Shot,BMCR,Lob,Natural,Advanced,"Back Mid Court Right — Lob, recover to T"
+VS_0121,Shot,FR,Boast,Slow,Advanced,"Front Right — Boast, recover to T"
+VS_0122,Movement,BMCL,,Explosive,Intermediate,"Back Mid Court Left — Move, recover to T"
+VS_0123,Simulation,FL,Boast->Drop,Natural,Intermediate,Front Left — Boast! Front Mid Court Right — Drop!
+VS_0124,Shot,MR,Drive,Natural,Advanced,"Mid Right — Drive, recover to T"
+VS_0125,Movement,FMCL,,Explosive,Beginner,"Front Mid Court Left — Move, recover to T"
+VS_0126,Movement,ML,,Explosive,Beginner,"Mid Left — Move, recover to T"
+VS_0127,Shot,BL,Boast,Slow,Advanced,"Back Left — Boast, recover to T"
+VS_0128,Simulation,BR,Lob->Drive,Explosive,Advanced,Back Right — Lob! Mid Left — Drive!
+VS_0129,Movement,BMCR,,Natural,Intermediate,"Back Mid Court Right — Move, recover to T"
+VS_0130,Simulation,ML,Volley->Kill,Explosive,Elite,Mid Left — Volley! Front Left — Kill!
+VS_0131,Simulation,BR,Drive->Lob,Explosive,Advanced,Back Right — Drive! Back Left — Lob!
+VS_0132,Movement,BR,,Natural,Advanced,"Back Right — Move, recover to T"
+VS_0133,Simulation,FR,Boast->Drive,Slow,Advanced,Front Right — Boast! Back Mid Court Left — Drive!
+VS_0134,Shot,BR,Boast,Explosive,Elite,"Back Right — Boast, recover to T"
+VS_0135,Custom,BR,Drive,Slow,Beginner,Custom — Back Right — Drive
+VS_0136,Custom,ML,Volley,Slow,Elite,Custom — Mid Left — Volley
+VS_0137,Simulation,ML,Drive->Boast,Natural,Elite,Mid Left — Drive! Back Right — Boast!
+VS_0138,Shot,FL,Boast,Slow,Elite,"Front Left — Boast, recover to T"
+VS_0139,Movement,BR,,Slow,Beginner,"Back Right — Move, recover to T"
+VS_0140,Movement,ML,,Natural,Beginner,"Mid Left — Move, recover to T"
+VS_0141,Movement,BMCR,,Natural,Intermediate,"Back Mid Court Right — Move, recover to T"
+VS_0142,Simulation,BMCL,Drive->Drive,Explosive,Intermediate,Back Mid Court Left — Drive! Back Right — Drive!
+VS_0143,Movement,BR,,Slow,Elite,"Back Right — Move, recover to T"
+VS_0144,Simulation,ML,Drive->Kill,Explosive,Advanced,Mid Left — Drive! Front Mid Court Right — Kill!
+VS_0145,Shot,FL,Kill,Slow,Beginner,"Front Left — Kill, recover to T"
+VS_0146,Shot,FMCR,Drop,Slow,Advanced,"Front Mid Court Right — Drop, recover to T"
+VS_0147,Custom,BR,Boast,Explosive,Intermediate,Custom — Back Right — Boast
+VS_0148,Custom,BMCR,Lob,Slow,Advanced,Custom — Back Mid Court Right — Lob
+VS_0149,Shot,FMCR,Drop,Slow,Intermediate,"Front Mid Court Right — Drop, recover to T"
+VS_0150,Shot,ML,Drive,Explosive,Advanced,"Mid Left — Drive, recover to T"
+VS_0151,Movement,BR,,Slow,Advanced,"Back Right — Move, recover to T"
+VS_0152,Shot,FMCL,Drop,Explosive,Beginner,"Front Mid Court Left — Drop, recover to T"
+VS_0153,Movement,BL,,Natural,Advanced,"Back Left — Move, recover to T"
+VS_0154,Shot,FMCL,Volley,Explosive,Beginner,"Front Mid Court Left — Volley, recover to T"
+VS_0155,Custom,FR,Drop,Slow,Intermediate,Custom — Front Right — Drop
+VS_0156,Custom,MR,Volley,Explosive,Intermediate,Custom — Mid Right — Volley
+VS_0157,Movement,BL,,Slow,Elite,"Back Left — Move, recover to T"
+VS_0158,Movement,FMCR,,Explosive,Beginner,"Front Mid Court Right — Move, recover to T"
+VS_0159,Shot,MR,Drive,Slow,Intermediate,"Mid Right — Drive, recover to T"
+VS_0160,Custom,BR,Boast,Natural,Beginner,Custom — Back Right — Boast
+VS_0161,Movement,FL,,Natural,Advanced,"Front Left — Move, recover to T"
+VS_0162,Custom,FMCL,Volley,Slow,Advanced,Custom — Front Mid Court Left — Volley
+VS_0163,Simulation,BMCR,Drive->Boast,Slow,Advanced,Back Mid Court Right — Drive! Back Right — Boast!
+VS_0164,Shot,FR,Boast,Natural,Elite,"Front Right — Boast, recover to T"
+VS_0165,Custom,BMCR,Drive,Natural,Intermediate,Custom — Back Mid Court Right — Drive
+VS_0166,Custom,BL,Drive,Explosive,Beginner,Custom — Back Left — Drive
+VS_0167,Custom,BMCR,Lob,Explosive,Beginner,Custom — Back Mid Court Right — Lob
+VS_0168,Custom,BL,Drive,Natural,Intermediate,Custom — Back Left — Drive
+VS_0169,Custom,MR,Volley,Explosive,Intermediate,Custom — Mid Right — Volley
+VS_0170,Shot,BL,Lob,Explosive,Beginner,"Back Left — Lob, recover to T"
+VS_0171,Custom,BMCR,Lob,Explosive,Advanced,Custom — Back Mid Court Right — Lob
+VS_0172,Simulation,FR,Kill->Drive,Slow,Advanced,Front Right — Kill! Back Mid Court Right — Drive!
+VS_0173,Movement,FMCR,,Explosive,Beginner,"Front Mid Court Right — Move, recover to T"
+VS_0174,Movement,BMCL,,Explosive,Intermediate,"Back Mid Court Left — Move, recover to T"
+VS_0175,Custom,FMCL,Drop,Natural,Beginner,Custom — Front Mid Court Left — Drop
+VS_0176,Movement,FMCR,,Slow,Intermediate,"Front Mid Court Right — Move, recover to T"
+VS_0177,Movement,MR,,Natural,Intermediate,"Mid Right — Move, recover to T"
+VS_0178,Shot,FR,Boast,Natural,Advanced,"Front Right — Boast, recover to T"
+VS_0179,Shot,BMCL,Lob,Slow,Advanced,"Back Mid Court Left — Lob, recover to T"
+VS_0180,Movement,FMCL,,Natural,Advanced,"Front Mid Court Left — Move, recover to T"
+VS_0181,Custom,FMCR,Kill,Explosive,Beginner,Custom — Front Mid Court Right — Kill
+VS_0182,Custom,FMCL,Kill,Slow,Elite,Custom — Front Mid Court Left — Kill
+VS_0183,Custom,FR,Boast,Explosive,Beginner,Custom — Front Right — Boast
+VS_0184,Custom,ML,Drive,Natural,Beginner,Custom — Mid Left — Drive
+VS_0185,Shot,FMCL,Drop,Explosive,Advanced,"Front Mid Court Left — Drop, recover to T"
+VS_0186,Custom,BMCR,Drive,Natural,Beginner,Custom — Back Mid Court Right — Drive
+VS_0187,Custom,FR,Boast,Explosive,Beginner,Custom — Front Right — Boast
+VS_0188,Movement,BMCL,,Slow,Beginner,"Back Mid Court Left — Move, recover to T"
+VS_0189,Movement,BR,,Explosive,Intermediate,"Back Right — Move, recover to T"
+VS_0190,Custom,FMCL,Kill,Natural,Beginner,Custom — Front Mid Court Left — Kill
+VS_0191,Shot,FMCR,Drop,Explosive,Advanced,"Front Mid Court Right — Drop, recover to T"
+VS_0192,Simulation,FR,Boast->Drive,Explosive,Intermediate,Front Right — Boast! Back Mid Court Right — Drive!
+VS_0193,Shot,FL,Drop,Natural,Elite,"Front Left — Drop, recover to T"
+VS_0194,Simulation,ML,Drive->Kill,Natural,Elite,Mid Left — Drive! Front Left — Kill!
+VS_0195,Shot,BMCR,Lob,Explosive,Intermediate,"Back Mid Court Right — Lob, recover to T"
+VS_0196,Custom,MR,Volley,Explosive,Intermediate,Custom — Mid Right — Volley
+VS_0197,Movement,FL,,Explosive,Advanced,"Front Left — Move, recover to T"
+VS_0198,Custom,FMCR,Drop,Explosive,Advanced,Custom — Front Mid Court Right — Drop
+VS_0199,Movement,FL,,Natural,Advanced,"Front Left — Move, recover to T"
+VS_0200,Custom,BMCR,Drive,Slow,Elite,Custom — Back Mid Court Right — Drive
+VS_0201,Simulation,BMCR,Lob->Lob,Slow,Intermediate,Back Mid Court Right — Lob! Back Mid Court Left — Lob!
+VS_0202,Custom,MR,Drive,Explosive,Elite,Custom — Mid Right — Drive
+VS_0203,Shot,FMCR,Volley,Explosive,Advanced,"Front Mid Court Right — Volley, recover to T"
+VS_0204,Shot,BL,Lob,Explosive,Advanced,"Back Left — Lob, recover to T"
+VS_0205,Custom,BMCR,Lob,Explosive,Intermediate,Custom — Back Mid Court Right — Lob
+VS_0206,Shot,FL,Boast,Slow,Intermediate,"Front Left — Boast, recover to T"
+VS_0207,Movement,FR,,Slow,Elite,"Front Right — Move, recover to T"
+VS_0208,Custom,FR,Boast,Natural,Elite,Custom — Front Right — Boast
+VS_0209,Custom,FR,Kill,Slow,Elite,Custom — Front Right — Kill
+VS_0210,Custom,FL,Boast,Slow,Intermediate,Custom — Front Left — Boast
+VS_0211,Shot,FMCL,Drop,Slow,Advanced,"Front Mid Court Left — Drop, recover to T"
+VS_0212,Shot,BL,Drive,Explosive,Intermediate,"Back Left — Drive, recover to T"
+VS_0213,Simulation,BL,Drive->Drop,Natural,Beginner,Back Left — Drive! Front Mid Court Right — Drop!
+VS_0214,Shot,BMCL,Drive,Natural,Beginner,"Back Mid Court Left — Drive, recover to T"
+VS_0215,Custom,BMCL,Drive,Natural,Elite,Custom — Back Mid Court Left — Drive
+VS_0216,Simulation,FL,Boast->Volley,Slow,Elite,Front Left — Boast! Front Mid Court Left — Volley!
+VS_0217,Movement,ML,,Natural,Intermediate,"Mid Left — Move, recover to T"
+VS_0218,Simulation,BMCL,Lob->Drive,Slow,Beginner,Back Mid Court Left — Lob! Mid Left — Drive!
+VS_0219,Custom,FR,Boast,Natural,Elite,Custom — Front Right — Boast
+VS_0220,Shot,BR,Lob,Natural,Elite,"Back Right — Lob, recover to T"
+VS_0221,Movement,FMCL,,Explosive,Beginner,"Front Mid Court Left — Move, recover to T"
+VS_0222,Custom,BR,Drive,Natural,Advanced,Custom — Back Right — Drive
+VS_0223,Custom,BL,Boast,Natural,Advanced,Custom — Back Left — Boast
+VS_0224,Shot,BMCL,Lob,Slow,Elite,"Back Mid Court Left — Lob, recover to T"
+VS_0225,Simulation,BL,Boast->Boast,Explosive,Beginner,Back Left — Boast! Back Right — Boast!
+VS_0226,Movement,BMCR,,Natural,Elite,"Back Mid Court Right — Move, recover to T"
+VS_0227,Custom,FR,Boast,Natural,Beginner,Custom — Front Right — Boast
+VS_0228,Custom,BMCL,Lob,Explosive,Elite,Custom — Back Mid Court Left — Lob
+VS_0229,Simulation,BMCL,Drive->Drop,Natural,Elite,Back Mid Court Left — Drive! Front Right — Drop!
+VS_0230,Shot,BMCR,Drive,Explosive,Intermediate,"Back Mid Court Right — Drive, recover to T"
+VS_0231,Movement,MR,,Slow,Beginner,"Mid Right — Move, recover to T"
+VS_0232,Custom,BMCR,Drive,Slow,Advanced,Custom — Back Mid Court Right — Drive
+VS_0233,Shot,FL,Drop,Explosive,Beginner,"Front Left — Drop, recover to T"
+VS_0234,Custom,ML,Drive,Natural,Beginner,Custom — Mid Left — Drive
+VS_0235,Shot,MR,Volley,Natural,Beginner,"Mid Right — Volley, recover to T"
+VS_0236,Shot,BMCL,Drive,Natural,Elite,"Back Mid Court Left — Drive, recover to T"
+VS_0237,Movement,FL,,Slow,Intermediate,"Front Left — Move, recover to T"
+VS_0238,Shot,ML,Volley,Explosive,Intermediate,"Mid Left — Volley, recover to T"
+VS_0239,Simulation,BL,Boast->Boast,Explosive,Elite,Back Left — Boast! Front Right — Boast!
+VS_0240,Movement,FR,,Slow,Beginner,"Front Right — Move, recover to T"
+VS_0241,Simulation,BL,Drive->Volley,Natural,Advanced,Back Left — Drive! Mid Right — Volley!
+VS_0242,Simulation,FR,Drop->Volley,Natural,Beginner,Front Right — Drop! Mid Right — Volley!
+VS_0243,Simulation,ML,Drive->Volley,Explosive,Beginner,Mid Left — Drive! Front Mid Court Left — Volley!
+VS_0244,Movement,BMCR,,Explosive,Beginner,"Back Mid Court Right — Move, recover to T"
+VS_0245,Movement,MR,,Slow,Intermediate,"Mid Right — Move, recover to T"
+VS_0246,Movement,FL,,Explosive,Advanced,"Front Left — Move, recover to T"
+VS_0247,Shot,BMCR,Lob,Slow,Elite,"Back Mid Court Right — Lob, recover to T"
+VS_0248,Shot,BL,Lob,Natural,Advanced,"Back Left — Lob, recover to T"
+VS_0249,Movement,FMCL,,Explosive,Intermediate,"Front Mid Court Left — Move, recover to T"
+VS_0250,Movement,FL,,Slow,Intermediate,"Front Left — Move, recover to T"
+VS_0251,Custom,FMCL,Volley,Natural,Beginner,Custom — Front Mid Court Left — Volley
+VS_0252,Shot,BMCL,Lob,Explosive,Beginner,"Back Mid Court Left — Lob, recover to T"
+VS_0253,Shot,MR,Drive,Natural,Beginner,"Mid Right — Drive, recover to T"
+VS_0254,Movement,MR,,Slow,Elite,"Mid Right — Move, recover to T"
+VS_0255,Simulation,MR,Volley->Drive,Natural,Beginner,Mid Right — Volley! Back Left — Drive!
+VS_0256,Simulation,BR,Boast->Lob,Slow,Advanced,Back Right — Boast! Back Left — Lob!
+VS_0257,Movement,FMCR,,Natural,Intermediate,"Front Mid Court Right — Move, recover to T"
+VS_0258,Custom,FMCL,Kill,Slow,Advanced,Custom — Front Mid Court Left — Kill
+VS_0259,Movement,BR,,Explosive,Elite,"Back Right — Move, recover to T"
+VS_0260,Shot,FL,Drop,Explosive,Beginner,"Front Left — Drop, recover to T"
+VS_0261,Custom,FR,Boast,Explosive,Advanced,Custom — Front Right — Boast
+VS_0262,Simulation,FR,Boast->Drop,Explosive,Intermediate,Front Right — Boast! Front Mid Court Right — Drop!
+VS_0263,Custom,FL,Kill,Natural,Elite,Custom — Front Left — Kill
+VS_0264,Movement,FR,,Explosive,Intermediate,"Front Right — Move, recover to T"
+VS_0265,Movement,BR,,Slow,Intermediate,"Back Right — Move, recover to T"
+VS_0266,Shot,FMCL,Kill,Explosive,Advanced,"Front Mid Court Left — Kill, recover to T"
+VS_0267,Shot,FMCL,Volley,Natural,Advanced,"Front Mid Court Left — Volley, recover to T"
+VS_0268,Movement,BMCL,,Explosive,Beginner,"Back Mid Court Left — Move, recover to T"
+VS_0269,Movement,FMCR,,Explosive,Intermediate,"Front Mid Court Right — Move, recover to T"
+VS_0270,Simulation,FL,Drop->Boast,Explosive,Beginner,Front Left — Drop! Front Left — Boast!
+VS_0271,Movement,FMCR,,Natural,Intermediate,"Front Mid Court Right — Move, recover to T"
+VS_0272,Simulation,ML,Drive->Lob,Slow,Intermediate,Mid Left — Drive! Back Mid Court Left — Lob!
+VS_0273,Simulation,BR,Drive->Volley,Slow,Advanced,Back Right — Drive! Front Mid Court Right — Volley!
+VS_0274,Movement,FMCR,,Natural,Intermediate,"Front Mid Court Right — Move, recover to T"
+VS_0275,Custom,FR,Boast,Explosive,Beginner,Custom — Front Right — Boast
+VS_0276,Shot,FMCR,Drop,Slow,Advanced,"Front Mid Court Right — Drop, recover to T"
+VS_0277,Custom,MR,Volley,Slow,Intermediate,Custom — Mid Right — Volley
+VS_0278,Shot,FMCR,Drop,Explosive,Advanced,"Front Mid Court Right — Drop, recover to T"
+VS_0279,Movement,BMCR,,Explosive,Beginner,"Back Mid Court Right — Move, recover to T"
+VS_0280,Shot,BL,Drive,Natural,Beginner,"Back Left — Drive, recover to T"
+VS_0281,Simulation,BR,Drive->Drop,Slow,Beginner,Back Right — Drive! Front Right — Drop!
+VS_0282,Movement,ML,,Slow,Elite,"Mid Left — Move, recover to T"
+VS_0283,Simulation,FL,Boast->Drive,Natural,Elite,Front Left — Boast! Back Mid Court Right — Drive!
+VS_0284,Shot,BMCL,Lob,Slow,Advanced,"Back Mid Court Left — Lob, recover to T"
+VS_0285,Movement,FMCL,,Natural,Intermediate,"Front Mid Court Left — Move, recover to T"
+VS_0286,Shot,MR,Volley,Natural,Beginner,"Mid Right — Volley, recover to T"
+VS_0287,Simulation,BMCR,Drive->Lob,Natural,Advanced,Back Mid Court Right — Drive! Back Right — Lob!
+VS_0288,Movement,FL,,Natural,Beginner,"Front Left — Move, recover to T"
+VS_0289,Movement,MR,,Explosive,Advanced,"Mid Right — Move, recover to T"
+VS_0290,Movement,FR,,Slow,Beginner,"Front Right — Move, recover to T"
+VS_0291,Custom,FMCR,Kill,Natural,Intermediate,Custom — Front Mid Court Right — Kill
+VS_0292,Simulation,ML,Volley->Drive,Natural,Beginner,Mid Left — Volley! Mid Right — Drive!
+VS_0293,Simulation,FMCL,Drop->Drive,Natural,Beginner,Front Mid Court Left — Drop! Back Mid Court Right — Drive!
+VS_0294,Custom,BMCR,Drive,Slow,Advanced,Custom — Back Mid Court Right — Drive
+VS_0295,Custom,BL,Boast,Slow,Advanced,Custom — Back Left — Boast
+VS_0296,Shot,ML,Drive,Explosive,Elite,"Mid Left — Drive, recover to T"
+VS_0297,Simulation,FL,Drop->Lob,Slow,Beginner,Front Left — Drop! Back Left — Lob!
+VS_0298,Custom,BMCR,Lob,Explosive,Advanced,Custom — Back Mid Court Right — Lob
+VS_0299,Shot,BMCL,Drive,Explosive,Intermediate,"Back Mid Court Left — Drive, recover to T"
+VS_0300,Movement,BR,,Explosive,Beginner,"Back Right — Move, recover to T"
+VS_0301,Custom,FL,Kill,Natural,Elite,Custom — Front Left — Kill
+VS_0302,Shot,FL,Drop,Slow,Intermediate,"Front Left — Drop, recover to T"
+VS_0303,Custom,FMCR,Volley,Slow,Beginner,Custom — Front Mid Court Right — Volley
+VS_0304,Simulation,FMCR,Volley->Boast,Explosive,Elite,Front Mid Court Right — Volley! Back Left — Boast!
+VS_0305,Shot,FMCL,Kill,Natural,Beginner,"Front Mid Court Left — Kill, recover to T"
+VS_0306,Shot,MR,Volley,Natural,Beginner,"Mid Right — Volley, recover to T"
+VS_0307,Movement,FL,,Explosive,Intermediate,"Front Left — Move, recover to T"
+VS_0308,Movement,FR,,Natural,Advanced,"Front Right — Move, recover to T"
+VS_0309,Shot,BL,Lob,Slow,Advanced,"Back Left — Lob, recover to T"
+VS_0310,Movement,ML,,Explosive,Intermediate,"Mid Left — Move, recover to T"
+VS_0311,Shot,BR,Boast,Explosive,Advanced,"Back Right — Boast, recover to T"
+VS_0312,Movement,FMCR,,Explosive,Intermediate,"Front Mid Court Right — Move, recover to T"
+VS_0313,Movement,BMCR,,Natural,Intermediate,"Back Mid Court Right — Move, recover to T"
+VS_0314,Shot,FR,Drop,Natural,Beginner,"Front Right — Drop, recover to T"
+VS_0315,Custom,FMCR,Kill,Natural,Elite,Custom — Front Mid Court Right — Kill
+VS_0316,Shot,BR,Drive,Slow,Intermediate,"Back Right — Drive, recover to T"
+VS_0317,Movement,FR,,Explosive,Beginner,"Front Right — Move, recover to T"
+VS_0318,Simulation,FMCL,Volley->Lob,Explosive,Elite,Front Mid Court Left — Volley! Back Mid Court Left — Lob!
+VS_0319,Custom,BR,Boast,Explosive,Beginner,Custom — Back Right — Boast
+VS_0320,Shot,BMCL,Drive,Natural,Beginner,"Back Mid Court Left — Drive, recover to T"
+VS_0321,Simulation,MR,Volley->Volley,Natural,Beginner,Mid Right — Volley! Mid Left — Volley!
+VS_0322,Movement,BR,,Slow,Advanced,"Back Right — Move, recover to T"
+VS_0323,Shot,FL,Drop,Explosive,Intermediate,"Front Left — Drop, recover to T"
+VS_0324,Simulation,FMCR,Drop->Volley,Explosive,Elite,Front Mid Court Right — Drop! Front Mid Court Left — Volley!
+VS_0325,Custom,FMCR,Kill,Natural,Intermediate,Custom — Front Mid Court Right — Kill
+VS_0326,Movement,BMCL,,Slow,Beginner,"Back Mid Court Left — Move, recover to T"
+VS_0327,Shot,BR,Boast,Natural,Intermediate,"Back Right — Boast, recover to T"
+VS_0328,Shot,BL,Boast,Natural,Beginner,"Back Left — Boast, recover to T"
+VS_0329,Shot,FR,Boast,Explosive,Intermediate,"Front Right — Boast, recover to T"
+VS_0330,Simulation,BMCR,Drive->Lob,Natural,Advanced,Back Mid Court Right — Drive! Back Mid Court Left — Lob!
+VS_0331,Shot,MR,Volley,Explosive,Elite,"Mid Right — Volley, recover to T"
+VS_0332,Simulation,BMCL,Drive->Drive,Explosive,Intermediate,Back Mid Court Left — Drive! Back Right — Drive!
+VS_0333,Custom,FL,Drop,Explosive,Beginner,Custom — Front Left — Drop
+VS_0334,Simulation,BMCL,Drive->Volley,Explosive,Elite,Back Mid Court Left — Drive! Front Mid Court Right — Volley!
+VS_0335,Movement,BMCL,,Explosive,Intermediate,"Back Mid Court Left — Move, recover to T"
+VS_0336,Custom,BR,Lob,Natural,Beginner,Custom — Back Right — Lob
+VS_0337,Shot,FMCR,Volley,Explosive,Intermediate,"Front Mid Court Right — Volley, recover to T"
+VS_0338,Simulation,BL,Lob->Drive,Slow,Advanced,Back Left — Lob! Back Mid Court Left — Drive!
+VS_0339,Custom,FMCR,Kill,Explosive,Elite,Custom — Front Mid Court Right — Kill
+VS_0340,Simulation,ML,Drive->Drop,Explosive,Elite,Mid Left — Drive! Front Right — Drop!
+VS_0341,Movement,FR,,Slow,Beginner,"Front Right — Move, recover to T"
+VS_0342,Simulation,FL,Kill->Volley,Natural,Elite,Front Left — Kill! Mid Left — Volley!
+VS_0343,Movement,FL,,Explosive,Intermediate,"Front Left — Move, recover to T"
+VS_0344,Movement,FMCR,,Slow,Beginner,"Front Mid Court Right — Move, recover to T"
+VS_0345,Custom,FL,Drop,Natural,Elite,Custom — Front Left — Drop
+VS_0346,Shot,BL,Lob,Explosive,Intermediate,"Back Left — Lob, recover to T"
+VS_0347,Movement,FR,,Explosive,Beginner,"Front Right — Move, recover to T"
+VS_0348,Shot,FR,Boast,Explosive,Beginner,"Front Right — Boast, recover to T"
+VS_0349,Shot,BMCL,Drive,Explosive,Elite,"Back Mid Court Left — Drive, recover to T"
+VS_0350,Shot,BMCL,Drive,Explosive,Advanced,"Back Mid Court Left — Drive, recover to T"
+VS_0351,Simulation,BL,Boast->Kill,Natural,Advanced,Back Left — Boast! Front Left — Kill!
+VS_0352,Custom,FMCR,Kill,Explosive,Intermediate,Custom — Front Mid Court Right — Kill
+VS_0353,Custom,ML,Drive,Explosive,Advanced,Custom — Mid Left — Drive
+VS_0354,Shot,BMCL,Drive,Explosive,Beginner,"Back Mid Court Left — Drive, recover to T"
+VS_0355,Custom,FR,Drop,Slow,Beginner,Custom — Front Right — Drop
+VS_0356,Movement,MR,,Natural,Advanced,"Mid Right — Move, recover to T"
+VS_0357,Movement,ML,,Explosive,Advanced,"Mid Left — Move, recover to T"
+VS_0358,Shot,BR,Boast,Natural,Elite,"Back Right — Boast, recover to T"
+VS_0359,Simulation,FL,Boast->Drop,Explosive,Beginner,Front Left — Boast! Front Right — Drop!
+VS_0360,Movement,FL,,Slow,Intermediate,"Front Left — Move, recover to T"
+VS_0361,Shot,BL,Lob,Slow,Elite,"Back Left — Lob, recover to T"
+VS_0362,Shot,FMCL,Volley,Natural,Elite,"Front Mid Court Left — Volley, recover to T"
+VS_0363,Simulation,FL,Boast->Drive,Slow,Advanced,Front Left — Boast! Mid Left — Drive!
+VS_0364,Shot,BMCR,Lob,Natural,Advanced,"Back Mid Court Right — Lob, recover to T"
+VS_0365,Simulation,BR,Lob->Drive,Slow,Advanced,Back Right — Lob! Back Left — Drive!
+VS_0366,Movement,BMCR,,Natural,Intermediate,"Back Mid Court Right — Move, recover to T"
+VS_0367,Simulation,FMCR,Drop->Volley,Natural,Intermediate,Front Mid Court Right — Drop! Mid Left — Volley!
+VS_0368,Custom,BMCR,Lob,Slow,Advanced,Custom — Back Mid Court Right — Lob
+VS_0369,Movement,FMCL,,Slow,Beginner,"Front Mid Court Left — Move, recover to T"
+VS_0370,Shot,BMCR,Drive,Explosive,Elite,"Back Mid Court Right — Drive, recover to T"
+VS_0371,Shot,BMCR,Lob,Natural,Elite,"Back Mid Court Right — Lob, recover to T"
+VS_0372,Custom,BR,Lob,Slow,Beginner,Custom — Back Right — Lob
+VS_0373,Custom,BMCR,Lob,Slow,Elite,Custom — Back Mid Court Right — Lob
+VS_0374,Shot,BL,Lob,Explosive,Elite,"Back Left — Lob, recover to T"
+VS_0375,Movement,BMCL,,Natural,Intermediate,"Back Mid Court Left — Move, recover to T"
+VS_0376,Movement,MR,,Natural,Beginner,"Mid Right — Move, recover to T"
+VS_0377,Shot,BR,Boast,Natural,Beginner,"Back Right — Boast, recover to T"
+VS_0378,Custom,BL,Drive,Slow,Beginner,Custom — Back Left — Drive
+VS_0379,Shot,BMCR,Drive,Explosive,Advanced,"Back Mid Court Right — Drive, recover to T"
+VS_0380,Simulation,BL,Lob->Drop,Natural,Intermediate,Back Left — Lob! Front Mid Court Left — Drop!
+VS_0381,Custom,BR,Drive,Slow,Advanced,Custom — Back Right — Drive
+VS_0382,Simulation,MR,Drive->Kill,Explosive,Advanced,Mid Right — Drive! Front Mid Court Left — Kill!
+VS_0383,Custom,FL,Boast,Natural,Beginner,Custom — Front Left — Boast
+VS_0384,Simulation,BL,Lob->Volley,Explosive,Advanced,Back Left — Lob! Front Mid Court Left — Volley!
+VS_0385,Custom,FMCR,Drop,Explosive,Advanced,Custom — Front Mid Court Right — Drop
+VS_0386,Custom,BMCR,Drive,Slow,Intermediate,Custom — Back Mid Court Right — Drive
+VS_0387,Movement,BMCR,,Explosive,Advanced,"Back Mid Court Right — Move, recover to T"
+VS_0388,Simulation,BMCL,Drive->Drop,Explosive,Advanced,Back Mid Court Left — Drive! Front Left — Drop!
+VS_0389,Shot,FL,Kill,Natural,Intermediate,"Front Left — Kill, recover to T"
+VS_0390,Shot,FMCL,Kill,Slow,Elite,"Front Mid Court Left — Kill, recover to T"
+VS_0391,Simulation,ML,Drive->Drive,Natural,Beginner,Mid Left — Drive! Mid Right — Drive!
+VS_0392,Shot,FMCL,Volley,Explosive,Intermediate,"Front Mid Court Left — Volley, recover to T"
+VS_0393,Shot,FR,Kill,Slow,Advanced,"Front Right — Kill, recover to T"
+VS_0394,Shot,FL,Boast,Explosive,Intermediate,"Front Left — Boast, recover to T"
+VS_0395,Custom,FMCL,Volley,Natural,Advanced,Custom — Front Mid Court Left — Volley
+VS_0396,Shot,BMCL,Lob,Slow,Advanced,"Back Mid Court Left — Lob, recover to T"
+VS_0397,Shot,BR,Drive,Explosive,Intermediate,"Back Right — Drive, recover to T"
+VS_0398,Custom,MR,Drive,Slow,Beginner,Custom — Mid Right — Drive
+VS_0399,Simulation,BMCR,Lob->Drive,Natural,Beginner,Back Mid Court Right — Lob! Back Mid Court Left — Drive!
+VS_0400,Custom,FL,Boast,Explosive,Advanced,Custom — Front Left — Boast
+VS_0401,Shot,BR,Drive,Explosive,Beginner,"Back Right — Drive, recover to T"
+VS_0402,Custom,ML,Drive,Explosive,Beginner,Custom — Mid Left — Drive
+VS_0403,Shot,BR,Lob,Natural,Elite,"Back Right — Lob, recover to T"
+VS_0404,Custom,BMCL,Lob,Explosive,Elite,Custom — Back Mid Court Left — Lob
+VS_0405,Simulation,FMCR,Kill->Drop,Natural,Intermediate,Front Mid Court Right — Kill! Front Mid Court Left — Drop!
+VS_0406,Shot,FR,Boast,Slow,Beginner,"Front Right — Boast, recover to T"
+VS_0407,Custom,MR,Volley,Explosive,Elite,Custom — Mid Right — Volley
+VS_0408,Shot,FR,Kill,Slow,Intermediate,"Front Right — Kill, recover to T"
+VS_0409,Simulation,BMCL,Drive->Lob,Natural,Beginner,Back Mid Court Left — Drive! Back Mid Court Right — Lob!
+VS_0410,Shot,ML,Volley,Explosive,Advanced,"Mid Left — Volley, recover to T"
+VS_0411,Shot,BMCR,Lob,Natural,Intermediate,"Back Mid Court Right — Lob, recover to T"
+VS_0412,Movement,BR,,Slow,Elite,"Back Right — Move, recover to T"
+VS_0413,Shot,BR,Drive,Slow,Beginner,"Back Right — Drive, recover to T"
+VS_0414,Shot,ML,Drive,Natural,Advanced,"Mid Left — Drive, recover to T"
+VS_0415,Movement,BMCR,,Natural,Advanced,"Back Mid Court Right — Move, recover to T"
+VS_0416,Shot,MR,Drive,Natural,Intermediate,"Mid Right — Drive, recover to T"
+VS_0417,Movement,BMCR,,Natural,Beginner,"Back Mid Court Right — Move, recover to T"
+VS_0418,Shot,FMCL,Volley,Slow,Advanced,"Front Mid Court Left — Volley, recover to T"
+VS_0419,Simulation,BR,Lob->Kill,Slow,Elite,Back Right — Lob! Front Right — Kill!
+VS_0420,Shot,ML,Volley,Slow,Beginner,"Mid Left — Volley, recover to T"
+VS_0421,Shot,FR,Kill,Explosive,Elite,"Front Right — Kill, recover to T"
+VS_0422,Simulation,BR,Drive->Kill,Slow,Intermediate,Back Right — Drive! Front Mid Court Right — Kill!
+VS_0423,Custom,FMCR,Drop,Natural,Elite,Custom — Front Mid Court Right — Drop
+VS_0424,Custom,BMCR,Lob,Slow,Elite,Custom — Back Mid Court Right — Lob
+VS_0425,Custom,BMCR,Lob,Explosive,Beginner,Custom — Back Mid Court Right — Lob
+VS_0426,Custom,BMCR,Lob,Natural,Elite,Custom — Back Mid Court Right — Lob
+VS_0427,Simulation,ML,Volley->Drive,Natural,Advanced,Mid Left — Volley! Back Mid Court Left — Drive!
+VS_0428,Simulation,FMCL,Drop->Boast,Slow,Intermediate,Front Mid Court Left — Drop! Back Left — Boast!
+VS_0429,Custom,FR,Boast,Explosive,Intermediate,Custom — Front Right — Boast
+VS_0430,Movement,BL,,Slow,Beginner,"Back Left — Move, recover to T"
+VS_0431,Movement,BMCL,,Natural,Intermediate,"Back Mid Court Left — Move, recover to T"
+VS_0432,Simulation,MR,Volley->Volley,Slow,Elite,Mid Right — Volley! Mid Right — Volley!
+VS_0433,Simulation,BMCR,Lob->Lob,Slow,Intermediate,Back Mid Court Right — Lob! Back Left — Lob!
+VS_0434,Simulation,FMCR,Kill->Kill,Natural,Intermediate,Front Mid Court Right — Kill! Front Mid Court Left — Kill!
+VS_0435,Custom,FL,Kill,Explosive,Intermediate,Custom — Front Left — Kill
+VS_0436,Shot,FL,Drop,Explosive,Elite,"Front Left — Drop, recover to T"
+VS_0437,Shot,BMCR,Drive,Explosive,Beginner,"Back Mid Court Right — Drive, recover to T"
+VS_0438,Custom,FL,Drop,Natural,Elite,Custom — Front Left — Drop
+VS_0439,Shot,BMCL,Lob,Natural,Advanced,"Back Mid Court Left — Lob, recover to T"
+VS_0440,Shot,BR,Boast,Slow,Elite,"Back Right — Boast, recover to T"
+VS_0441,Custom,BMCL,Lob,Natural,Intermediate,Custom — Back Mid Court Left — Lob
+VS_0442,Simulation,FR,Kill->Volley,Slow,Advanced,Front Right — Kill! Mid Left — Volley!
+VS_0443,Simulation,FR,Boast->Volley,Natural,Beginner,Front Right — Boast! Mid Right — Volley!
+VS_0444,Shot,BMCR,Lob,Slow,Intermediate,"Back Mid Court Right — Lob, recover to T"
+VS_0445,Shot,BL,Boast,Natural,Elite,"Back Left — Boast, recover to T"
+VS_0446,Simulation,FL,Kill->Boast,Slow,Elite,Front Left — Kill! Front Right — Boast!
+VS_0447,Custom,FR,Kill,Explosive,Intermediate,Custom — Front Right — Kill
+VS_0448,Movement,FR,,Explosive,Elite,"Front Right — Move, recover to T"
+VS_0449,Movement,BR,,Natural,Advanced,"Back Right — Move, recover to T"
+VS_0450,Custom,ML,Drive,Explosive,Beginner,Custom — Mid Left — Drive
+VS_0451,Custom,ML,Volley,Explosive,Intermediate,Custom — Mid Left — Volley
+VS_0452,Simulation,BL,Lob->Volley,Natural,Elite,Back Left — Lob! Front Mid Court Right — Volley!
+VS_0453,Custom,FMCL,Kill,Explosive,Beginner,Custom — Front Mid Court Left — Kill
+VS_0454,Custom,BMCL,Drive,Explosive,Beginner,Custom — Back Mid Court Left — Drive
+VS_0455,Shot,MR,Drive,Explosive,Elite,"Mid Right — Drive, recover to T"
+VS_0456,Shot,MR,Drive,Explosive,Beginner,"Mid Right — Drive, recover to T"
+VS_0457,Simulation,FL,Boast->Drive,Natural,Beginner,Front Left — Boast! Back Mid Court Left — Drive!
+VS_0458,Simulation,MR,Volley->Volley,Explosive,Elite,Mid Right — Volley! Mid Right — Volley!
+VS_0459,Simulation,BMCR,Drive->Lob,Explosive,Intermediate,Back Mid Court Right — Drive! Back Mid Court Right — Lob!
+VS_0460,Custom,MR,Volley,Natural,Intermediate,Custom — Mid Right — Volley
+VS_0461,Custom,FL,Kill,Explosive,Intermediate,Custom — Front Left — Kill
+VS_0462,Simulation,BMCR,Lob->Drive,Natural,Intermediate,Back Mid Court Right — Lob! Back Mid Court Left — Drive!
+VS_0463,Shot,ML,Volley,Natural,Beginner,"Mid Left — Volley, recover to T"
+VS_0464,Simulation,FL,Kill->Drive,Natural,Advanced,Front Left — Kill! Back Mid Court Left — Drive!
+VS_0465,Simulation,BR,Lob->Volley,Natural,Beginner,Back Right — Lob! Front Mid Court Right — Volley!
+VS_0466,Movement,MR,,Explosive,Beginner,"Mid Right — Move, recover to T"
+VS_0467,Simulation,BMCL,Drive->Boast,Slow,Advanced,Back Mid Court Left — Drive! Back Left — Boast!
+VS_0468,Movement,FL,,Explosive,Beginner,"Front Left — Move, recover to T"
+VS_0469,Shot,FMCR,Kill,Natural,Elite,"Front Mid Court Right — Kill, recover to T"
+VS_0470,Movement,FR,,Natural,Elite,"Front Right — Move, recover to T"
+VS_0471,Simulation,FR,Boast->Drop,Slow,Intermediate,Front Right — Boast! Front Right — Drop!
+VS_0472,Simulation,FMCR,Volley->Kill,Natural,Beginner,Front Mid Court Right — Volley! Front Mid Court Left — Kill!
+VS_0473,Movement,BMCL,,Slow,Beginner,"Back Mid Court Left — Move, recover to T"
+VS_0474,Shot,FMCR,Kill,Slow,Intermediate,"Front Mid Court Right — Kill, recover to T"
+VS_0475,Movement,MR,,Explosive,Advanced,"Mid Right — Move, recover to T"
+VS_0476,Custom,FR,Kill,Natural,Intermediate,Custom — Front Right — Kill
+VS_0477,Movement,FMCR,,Slow,Elite,"Front Mid Court Right — Move, recover to T"
+VS_0478,Custom,FMCR,Volley,Explosive,Intermediate,Custom — Front Mid Court Right — Volley
+VS_0479,Movement,ML,,Explosive,Intermediate,"Mid Left — Move, recover to T"
+VS_0480,Shot,BL,Lob,Natural,Elite,"Back Left — Lob, recover to T"
+VS_0481,Movement,BMCL,,Natural,Intermediate,"Back Mid Court Left — Move, recover to T"
+VS_0482,Shot,MR,Volley,Slow,Intermediate,"Mid Right — Volley, recover to T"
+VS_0483,Movement,FR,,Natural,Beginner,"Front Right — Move, recover to T"
+VS_0484,Movement,FR,,Natural,Beginner,"Front Right — Move, recover to T"
+VS_0485,Custom,BMCL,Drive,Natural,Beginner,Custom — Back Mid Court Left — Drive
+VS_0486,Simulation,MR,Drive->Lob,Explosive,Intermediate,Mid Right — Drive! Back Right — Lob!
+VS_0487,Custom,FMCL,Kill,Natural,Intermediate,Custom — Front Mid Court Left — Kill
+VS_0488,Shot,FMCL,Kill,Explosive,Advanced,"Front Mid Court Left — Kill, recover to T"
+VS_0489,Simulation,BMCR,Lob->Drop,Slow,Intermediate,Back Mid Court Right — Lob! Front Right — Drop!
+VS_0490,Simulation,BMCL,Lob->Kill,Explosive,Beginner,Back Mid Court Left — Lob! Front Right — Kill!
+VS_0491,Custom,FMCR,Volley,Slow,Elite,Custom — Front Mid Court Right — Volley
+VS_0492,Shot,FL,Kill,Slow,Intermediate,"Front Left — Kill, recover to T"
+VS_0493,Movement,BMCL,,Natural,Intermediate,"Back Mid Court Left — Move, recover to T"
+VS_0494,Movement,FMCL,,Explosive,Advanced,"Front Mid Court Left — Move, recover to T"
+VS_0495,Shot,FL,Kill,Natural,Advanced,"Front Left — Kill, recover to T"
+VS_0496,Simulation,ML,Volley->Lob,Explosive,Intermediate,Mid Left — Volley! Back Left — Lob!
+VS_0497,Custom,ML,Drive,Explosive,Intermediate,Custom — Mid Left — Drive
+VS_0498,Simulation,FL,Boast->Lob,Natural,Beginner,Front Left — Boast! Back Right — Lob!
+VS_0499,Custom,FMCR,Drop,Natural,Intermediate,Custom — Front Mid Court Right — Drop
+VS_0500,Simulation,FMCL,Drop->Volley,Slow,Elite,Front Mid Court Left — Drop! Mid Right — Volley!
+VS_0501,Simulation,BL,Drive->Drop,Explosive,Elite,Back Left — Drive! Front Mid Court Right — Drop!
+VS_0502,Simulation,FR,Drop->Drive,Natural,Intermediate,Front Right — Drop! Back Right — Drive!
+VS_0503,Shot,FMCL,Drop,Explosive,Elite,"Front Mid Court Left — Drop, recover to T"
+VS_0504,Simulation,FMCR,Kill->Boast,Natural,Beginner,Front Mid Court Right — Kill! Front Left — Boast!
+VS_0505,Custom,FMCL,Drop,Explosive,Elite,Custom — Front Mid Court Left — Drop
+VS_0506,Custom,FR,Kill,Slow,Beginner,Custom — Front Right — Kill
+VS_0507,Movement,MR,,Explosive,Intermediate,"Mid Right — Move, recover to T"
+VS_0508,Custom,BMCR,Lob,Slow,Advanced,Custom — Back Mid Court Right — Lob
+VS_0509,Movement,FMCL,,Natural,Advanced,"Front Mid Court Left — Move, recover to T"
+VS_0510,Custom,ML,Drive,Explosive,Intermediate,Custom — Mid Left — Drive
+VS_0511,Custom,FMCL,Kill,Explosive,Intermediate,Custom — Front Mid Court Left — Kill
+VS_0512,Shot,FMCR,Volley,Natural,Intermediate,"Front Mid Court Right — Volley, recover to T"
+VS_0513,Simulation,BL,Drive->Drop,Slow,Intermediate,Back Left — Drive! Front Left — Drop!
+VS_0514,Shot,MR,Volley,Explosive,Advanced,"Mid Right — Volley, recover to T"
+VS_0515,Movement,FR,,Slow,Beginner,"Front Right — Move, recover to T"
+VS_0516,Custom,FMCL,Kill,Slow,Elite,Custom — Front Mid Court Left — Kill
+VS_0517,Movement,BR,,Explosive,Beginner,"Back Right — Move, recover to T"
+VS_0518,Simulation,ML,Volley->Volley,Natural,Beginner,Mid Left — Volley! Front Mid Court Left — Volley!
+VS_0519,Movement,FR,,Slow,Advanced,"Front Right — Move, recover to T"
+VS_0520,Shot,FMCR,Kill,Natural,Beginner,"Front Mid Court Right — Kill, recover to T"
+VS_0521,Custom,BR,Drive,Natural,Beginner,Custom — Back Right — Drive
+VS_0522,Shot,FMCL,Drop,Natural,Beginner,"Front Mid Court Left — Drop, recover to T"
+VS_0523,Custom,FL,Kill,Explosive,Beginner,Custom — Front Left — Kill
+VS_0524,Custom,FMCL,Kill,Slow,Elite,Custom — Front Mid Court Left — Kill
+VS_0525,Movement,FMCL,,Natural,Beginner,"Front Mid Court Left — Move, recover to T"
+VS_0526,Movement,FMCR,,Natural,Intermediate,"Front Mid Court Right — Move, recover to T"
+VS_0527,Shot,FMCR,Drop,Explosive,Beginner,"Front Mid Court Right — Drop, recover to T"
+VS_0528,Custom,BMCL,Lob,Explosive,Beginner,Custom — Back Mid Court Left — Lob
+VS_0529,Simulation,FL,Boast->Lob,Slow,Intermediate,Front Left — Boast! Back Mid Court Left — Lob!
+VS_0530,Movement,FMCR,,Explosive,Intermediate,"Front Mid Court Right — Move, recover to T"
+VS_0531,Movement,BL,,Natural,Beginner,"Back Left — Move, recover to T"
+VS_0532,Movement,FR,,Natural,Beginner,"Front Right — Move, recover to T"
+VS_0533,Movement,MR,,Slow,Advanced,"Mid Right — Move, recover to T"
+VS_0534,Simulation,BMCR,Drive->Drop,Slow,Intermediate,Back Mid Court Right — Drive! Front Right — Drop!
+VS_0535,Shot,MR,Drive,Slow,Intermediate,"Mid Right — Drive, recover to T"
+VS_0536,Custom,BR,Lob,Explosive,Advanced,Custom — Back Right — Lob
+VS_0537,Simulation,FMCR,Volley->Volley,Explosive,Intermediate,Front Mid Court Right — Volley! Mid Left — Volley!
+VS_0538,Shot,FMCR,Drop,Natural,Beginner,"Front Mid Court Right — Drop, recover to T"
+VS_0539,Simulation,FMCL,Drop->Volley,Explosive,Intermediate,Front Mid Court Left — Drop! Front Mid Court Left — Volley!
+VS_0540,Shot,BL,Boast,Slow,Elite,"Back Left — Boast, recover to T"
+VS_0541,Custom,BR,Lob,Explosive,Intermediate,Custom — Back Right — Lob
+VS_0542,Shot,FR,Kill,Natural,Elite,"Front Right — Kill, recover to T"
+VS_0543,Simulation,FR,Drop->Kill,Natural,Advanced,Front Right — Drop! Front Mid Court Left — Kill!
+VS_0544,Movement,BMCR,,Natural,Intermediate,"Back Mid Court Right — Move, recover to T"
+VS_0545,Shot,ML,Volley,Slow,Intermediate,"Mid Left — Volley, recover to T"
+VS_0546,Shot,BR,Boast,Natural,Elite,"Back Right — Boast, recover to T"
+VS_0547,Custom,FR,Drop,Natural,Advanced,Custom — Front Right — Drop
+VS_0548,Simulation,FR,Kill->Kill,Slow,Intermediate,Front Right — Kill! Front Mid Court Left — Kill!
+VS_0549,Simulation,BMCL,Lob->Drive,Explosive,Elite,Back Mid Court Left — Lob! Back Mid Court Right — Drive!
+VS_0550,Shot,BMCL,Lob,Slow,Intermediate,"Back Mid Court Left — Lob, recover to T"
